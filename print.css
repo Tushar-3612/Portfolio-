@@ -1,0 +1,8 @@
+@page{size:900px 1150px;margin:0}
+@media print{
+*{print-color-adjust:exact;animation:none!important;transition:none!important}
+.cover,section,#journey{height:1150px;break-after:page;padding:60px;background-color:#080c16;overflow:hidden}
+#awards{break-after:auto}
+header{height:65px}.hero{min-height:790px;gap:0}.hero>div:first-child{flex:0 0 46%}.art{width:54%}h1{font-size:86px}h2{font-size:66px;margin:16px 0 42px}h3{font-size:27px}.actions,button,nav,header>a:last-child,.rail{display:none}header:after{content:'FULL-STACK DEVELOPER    /    2026';font:14px monospace;letter-spacing:2px;color:#91b8ff}.bio{align-items:center}.bio p{font-size:16px}.bio img{width:105px;height:105px}.grid{gap:40px 26px}.grid p{font-size:16px;margin:8px 0;line-height:1.4}.screen{margin-bottom:14px}.grid h3{margin:8px 0}.stack{margin:10px 0;font-size:12px}.sticky{position:static;height:auto}.chapters article{display:flex;min-height:165px;border-top:1px solid #90a7cf;margin:0}.chapters b{font-size:48px;min-width:220px}.chapters p{margin:8px 0}.record{padding:16px 0;gap:12px;font-size:16px;line-height:1.3}footer{margin-top:45px}footer h3{font-size:32px}
+}
+@media print{#journey{background:#d8e5ff!important}.art canvas{display:none!important}.art{aspect-ratio:1;background:url(/media/knot.png) center/contain no-repeat!important}}
